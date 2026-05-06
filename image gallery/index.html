@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<link rel="stylesheet" href="style.css">
+<h1>My Image Gallery</h1>
+<div class="filters">...</div>
+
+<div class="gallery">...</div>
+<div class="gallery">
+    <img src="images/img1.jpg" data-category="nature">
+    <img src="images/img2.jpg" data-category="nature">
+    <img src="images/img3.jpg" data-category="city">
+</div>
+<p id="no-images" style="display:none;">No images found</p>
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox">
+    <span id="close">&times;</span>
+    <img id="lightbox-img">
+    <button id="prev">Prev</button>
+    <button id="next">Next</button>
+</div>
+<div class="filters">
+    <button onclick="filterImages('all')">All</button>
+    <button onclick="filterImages('nature')">Nature</button>
+    <button onclick="filterImages('city')">City</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
